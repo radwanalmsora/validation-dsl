@@ -17,7 +17,7 @@ jobs:
         with:
           gradle-version: 8.14.3
       - name: Publish
-        run: gradle :library:publishToMavenCentral --no-configuration-cache -PLIB_VERSION=${GITHUB_REF_NAME#v}
+        run: gradle :library:publishToMavenCentral --no-configuration-cache
         env:
           ORG_GRADLE_PROJECT_mavenCentralUsername: ${{ secrets.MAVEN_CENTRAL_USERNAME }}
           ORG_GRADLE_PROJECT_mavenCentralPassword: ${{ secrets.MAVEN_CENTRAL_PASSWORD }}
