@@ -7,7 +7,7 @@ plugins {
 
 val groupName = "io.github.radwanalmsora"
 val artifactName = "validation-dsl"
-val libVersion = providers.gradleProperty("VERSION_NAME").get()
+val libVersion = providers.gradleProperty("LIB_VERSION").get()
 
 group = groupName
 version = libVersion
